@@ -1,0 +1,66 @@
+{
+  "foods": [
+    {
+      "id": 1,
+      "name": "Chicken Fried Rice",
+      "category": "Rice",
+      "price": 850,
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Vegetable Kottu",
+      "category": "Kottu",
+      "price": 650,
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Chicken Burger",
+      "category": "Burger",
+      "price": 950,
+      "available": true
+    },
+    {
+      "id": 4,
+      "name": "Fresh Lime Juice",
+      "category": "Drinks",
+      "price": 300,
+      "available": true
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Test Customer",
+      "email": "customer@example.com",
+      "phone": "0771234567"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customerId": 1,
+      "customerName": "Test Customer",
+      "items": [
+        {
+          "foodId": 1,
+          "name": "Chicken Fried Rice",
+          "unitPrice": 850,
+          "quantity": 2,
+          "subtotal": 1700
+        },
+        {
+          "foodId": 4,
+          "name": "Fresh Lime Juice",
+          "unitPrice": 300,
+          "quantity": 1,
+          "subtotal": 300
+        }
+      ],
+      "total": 2000,
+      "status": "pending",
+      "createdAt": "2026-12-01T06:54:16.031Z"
+    }
+  ]
+}
